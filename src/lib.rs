@@ -13,7 +13,9 @@
 #![deny(missing_docs)]
 
 pub mod conn;
+pub mod pool;
 pub mod resp;
 
 pub use conn::{ConnError, Connection, Transport};
+pub use pool::{Pool, PooledConnection};
 pub use resp::{encode_command, parse_reply, RespError, RespValue};
